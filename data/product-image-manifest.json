@@ -1,0 +1,364 @@
+{
+  "products": [
+    {
+      "slug": "adjustable-spotlight",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/adjustable-spotlight/01.webp",
+        "public/images/products/catalogue/adjustable-spotlight/02.webp",
+        "public/images/products/catalogue/adjustable-spotlight/03.webp"
+      ]
+    },
+    {
+      "slug": "ceiling-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/ceiling-light/01.webp",
+        "public/images/products/catalogue/ceiling-light/02.webp",
+        "public/images/products/catalogue/ceiling-light/03.webp"
+      ]
+    },
+    {
+      "slug": "cob-spotlight",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/cob-spotlight/01.webp",
+        "public/images/products/catalogue/cob-spotlight/02.webp",
+        "public/images/products/catalogue/cob-spotlight/03.webp"
+      ]
+    },
+    {
+      "slug": "cylinder-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/cylinder-light/01.webp",
+        "public/images/products/catalogue/cylinder-light/02.webp",
+        "public/images/products/catalogue/cylinder-light/03.webp"
+      ]
+    },
+    {
+      "slug": "deep-reflector",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/deep-reflector/01.webp",
+        "public/images/products/catalogue/deep-reflector/02.webp",
+        "public/images/products/catalogue/deep-reflector/03.webp"
+      ]
+    },
+    {
+      "slug": "glowbee-150",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/glowbee-150/01.webp",
+        "public/images/products/catalogue/glowbee-150/02.webp",
+        "public/images/products/catalogue/glowbee-150/03.webp"
+      ]
+    },
+    {
+      "slug": "glowbee-200",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/glowbee-200/01.webp",
+        "public/images/products/catalogue/glowbee-200/02.webp",
+        "public/images/products/catalogue/glowbee-200/03.webp"
+      ]
+    },
+    {
+      "slug": "grille-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/grille-light/01.webp",
+        "public/images/products/catalogue/grille-light/02.webp",
+        "public/images/products/catalogue/grille-light/03.webp"
+      ]
+    },
+    {
+      "slug": "linear-dual",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/linear-dual/01.webp",
+        "public/images/products/catalogue/linear-dual/02.webp",
+        "public/images/products/catalogue/linear-dual/03.webp"
+      ]
+    },
+    {
+      "slug": "linear-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/linear-light/01.webp",
+        "public/images/products/catalogue/linear-light/02.webp",
+        "public/images/products/catalogue/linear-light/03.webp"
+      ]
+    },
+    {
+      "slug": "linear-single",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/linear-single/01.webp",
+        "public/images/products/catalogue/linear-single/02.webp",
+        "public/images/products/catalogue/linear-single/03.webp"
+      ]
+    },
+    {
+      "slug": "magnetic-track-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/magnetic-track-light/01.webp",
+        "public/images/products/catalogue/magnetic-track-light/02.webp",
+        "public/images/products/catalogue/magnetic-track-light/03.webp"
+      ]
+    },
+    {
+      "slug": "neona-100",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/neona-100/01.webp",
+        "public/images/products/catalogue/neona-100/02.webp",
+        "public/images/products/catalogue/neona-100/03.webp"
+      ]
+    },
+    {
+      "slug": "neona-18",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/neona-18/01.webp",
+        "public/images/products/catalogue/neona-18/02.webp",
+        "public/images/products/catalogue/neona-18/03.webp"
+      ]
+    },
+    {
+      "slug": "neona-24",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/neona-24/01.webp",
+        "public/images/products/catalogue/neona-24/02.webp",
+        "public/images/products/catalogue/neona-24/03.webp"
+      ]
+    },
+    {
+      "slug": "neona-36",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/neona-36/01.webp",
+        "public/images/products/catalogue/neona-36/02.webp",
+        "public/images/products/catalogue/neona-36/03.webp"
+      ]
+    },
+    {
+      "slug": "neona-50",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/neona-50/01.webp",
+        "public/images/products/catalogue/neona-50/02.webp",
+        "public/images/products/catalogue/neona-50/03.webp"
+      ]
+    },
+    {
+      "slug": "novapro-100",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/novapro-100/01.webp",
+        "public/images/products/catalogue/novapro-100/02.webp",
+        "public/images/products/catalogue/novapro-100/03.webp"
+      ]
+    },
+    {
+      "slug": "novapro-50",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/novapro-50/01.webp",
+        "public/images/products/catalogue/novapro-50/02.webp",
+        "public/images/products/catalogue/novapro-50/03.webp"
+      ]
+    },
+    {
+      "slug": "oron-100",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/oron-100/01.webp",
+        "public/images/products/catalogue/oron-100/02.webp",
+        "public/images/products/catalogue/oron-100/03.webp"
+      ]
+    },
+    {
+      "slug": "oron-30",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/oron-30/01.webp",
+        "public/images/products/catalogue/oron-30/02.webp",
+        "public/images/products/catalogue/oron-30/03.webp"
+      ]
+    },
+    {
+      "slug": "oron-50",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/oron-50/01.webp",
+        "public/images/products/catalogue/oron-50/02.webp",
+        "public/images/products/catalogue/oron-50/03.webp"
+      ]
+    },
+    {
+      "slug": "panel-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/panel-light/01.webp",
+        "public/images/products/catalogue/panel-light/02.webp",
+        "public/images/products/catalogue/panel-light/03.webp"
+      ]
+    },
+    {
+      "slug": "pendant-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/pendant-light/01.webp",
+        "public/images/products/catalogue/pendant-light/02.webp",
+        "public/images/products/catalogue/pendant-light/03.webp"
+      ]
+    },
+    {
+      "slug": "profile-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/profile-light/01.webp",
+        "public/images/products/catalogue/profile-light/02.webp",
+        "public/images/products/catalogue/profile-light/03.webp"
+      ]
+    },
+    {
+      "slug": "recessed-downlight",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/recessed-downlight/01.webp",
+        "public/images/products/catalogue/recessed-downlight/02.webp",
+        "public/images/products/catalogue/recessed-downlight/03.webp"
+      ]
+    },
+    {
+      "slug": "reflector-dark-ring",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/reflector-dark-ring/01.webp",
+        "public/images/products/catalogue/reflector-dark-ring/02.webp",
+        "public/images/products/catalogue/reflector-dark-ring/03.webp"
+      ]
+    },
+    {
+      "slug": "reflector-exposed",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/reflector-exposed/01.webp",
+        "public/images/products/catalogue/reflector-exposed/02.webp",
+        "public/images/products/catalogue/reflector-exposed/03.webp"
+      ]
+    },
+    {
+      "slug": "reflector-grouped",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/reflector-grouped/01.webp",
+        "public/images/products/catalogue/reflector-grouped/02.webp",
+        "public/images/products/catalogue/reflector-grouped/03.webp"
+      ]
+    },
+    {
+      "slug": "round-black-exposed",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/round-black-exposed/01.webp",
+        "public/images/products/catalogue/round-black-exposed/02.webp",
+        "public/images/products/catalogue/round-black-exposed/03.webp"
+      ]
+    },
+    {
+      "slug": "round-black-grouped",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/round-black-grouped/01.webp",
+        "public/images/products/catalogue/round-black-grouped/02.webp",
+        "public/images/products/catalogue/round-black-grouped/03.webp"
+      ]
+    },
+    {
+      "slug": "round-black-multilens",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/round-black-multilens/01.webp",
+        "public/images/products/catalogue/round-black-multilens/02.webp",
+        "public/images/products/catalogue/round-black-multilens/03.webp"
+      ]
+    },
+    {
+      "slug": "round-silver-face",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/round-silver-face/01.webp",
+        "public/images/products/catalogue/round-silver-face/02.webp",
+        "public/images/products/catalogue/round-silver-face/03.webp"
+      ]
+    },
+    {
+      "slug": "round-silver-multilens",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/round-silver-multilens/01.webp",
+        "public/images/products/catalogue/round-silver-multilens/02.webp",
+        "public/images/products/catalogue/round-silver-multilens/03.webp"
+      ]
+    },
+    {
+      "slug": "strip-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/strip-light/01.webp",
+        "public/images/products/catalogue/strip-light/02.webp",
+        "public/images/products/catalogue/strip-light/03.webp"
+      ]
+    },
+    {
+      "slug": "surface-downlight",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/surface-downlight/01.webp",
+        "public/images/products/catalogue/surface-downlight/02.webp",
+        "public/images/products/catalogue/surface-downlight/03.webp"
+      ]
+    },
+    {
+      "slug": "suspended-linear-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/suspended-linear-light/01.webp",
+        "public/images/products/catalogue/suspended-linear-light/02.webp",
+        "public/images/products/catalogue/suspended-linear-light/03.webp"
+      ]
+    },
+    {
+      "slug": "track-light",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/track-light/01.webp",
+        "public/images/products/catalogue/track-light/02.webp",
+        "public/images/products/catalogue/track-light/03.webp"
+      ]
+    },
+    {
+      "slug": "vimio-150",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/vimio-150/01.webp",
+        "public/images/products/catalogue/vimio-150/02.webp",
+        "public/images/products/catalogue/vimio-150/03.webp"
+      ]
+    },
+    {
+      "slug": "wall-washer",
+      "completionStatus": "complete",
+      "targetPaths": [
+        "public/images/products/catalogue/wall-washer/01.webp",
+        "public/images/products/catalogue/wall-washer/02.webp",
+        "public/images/products/catalogue/wall-washer/03.webp"
+      ]
+    }
+  ]
+}
